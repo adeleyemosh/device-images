@@ -15380,6 +15380,8 @@
       "armor 33 pro": "Armor 31 Pro",
       "armor 34": "Armor 34",
       "armor 34 pro": "Armor 34 Pro",
+      "armor 36 pro": "Armor 36 Pro",
+      "armor 36 ultra": "Armor 36 Ultra",
       "armor 5s": "Armor_5S",
       "armor 7": "Armor 7",
       "armor 7e": "Armor_7E",
@@ -18316,6 +18318,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-11-27T11:59:37.867138+00:00",
+  "generated_at": "2026-11-29T11:46:28.825687+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
