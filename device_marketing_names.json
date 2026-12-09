@@ -15753,7 +15753,7 @@
       "pa2373": "vivo Pad2",
       "pa2455": "PA2535",
       "pa2473": "vivo Pad3 Pro",
-      "pa2511": "vivo Pad SE",
+      "pa2511": "Pad SE 2s",
       "pa2535": "PA2535",
       "pa2553": "Pad5",
       "pa2573": "vivo Pad5 Pro",
@@ -16324,6 +16324,7 @@
       "v2614": "Y31s 5G",
       "v2615": "V70 Lite 5G",
       "v2617a": "Y600i m\u7248",
+      "v2619": "X500",
       "v2620a": "S60t",
       "v2621": "X500 Pro",
       "v2622": "X500 Pro",
@@ -16347,6 +16348,7 @@
       "v2648": "V80",
       "v2649": "V80",
       "v2650": "Y05i",
+      "v2652": "T6 5G",
       "v2655": "Y600 5G",
       "v2656": "X500 E",
       "v2664": "Y05",
@@ -16355,6 +16357,7 @@
       "v2668": "Y05s",
       "v2669": "Y11s 5G",
       "v2670": "Y21s 5G",
+      "v2673": "V80 Lite 5G",
       "v2675": "V80 Lite 5G",
       "vivo 1601": "1601",
       "vivo 1603": "Y55",
@@ -17551,6 +17554,7 @@
       "z2581": "Z2581",
       "z2582": "Z2582",
       "z2586n": "ZTE A77 5G",
+      "z2601": "Z2601",
       "z3": "Ukraine, Kazakhstan, Azerbaijan",
       "z3001s": "sapphire lte",
       "z3153v": "Z3153V",
@@ -18389,6 +18393,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-07T13:00:23.435533+00:00",
+  "generated_at": "2026-12-09T16:18:59.362125+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
