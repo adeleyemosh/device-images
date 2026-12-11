@@ -9140,6 +9140,7 @@
       "opg05": "Reno13 A",
       "opg07": "Find X9",
       "opg08": "Reno15 A",
+      "opg09": "Find X10",
       "oppo a33m": "A33m",
       "oppo a35": "A35",
       "oppo a37": "A37",
@@ -18393,6 +18394,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-09T16:18:59.362125+00:00",
+  "generated_at": "2026-12-11T19:16:53.071024+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
