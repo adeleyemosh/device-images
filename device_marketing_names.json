@@ -8749,6 +8749,7 @@
       "pms110": "OnePlus Ace 7 Pro",
       "pyb110": "OnePlus 16",
       "pyf110": "OnePlus Ace 7",
+      "pyp110": "OnePlus Turbo 7 Pro",
       "pyr110": "\u4e00\u52a0 Turbo 6X Pro",
       "pys110": "PYS110",
       "s70a": "N1",
@@ -18394,6 +18395,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-11T19:16:53.071024+00:00",
+  "generated_at": "2026-12-13T17:19:12.563637+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
