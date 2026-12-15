@@ -8749,6 +8749,7 @@
       "pms110": "OnePlus Ace 7 Pro",
       "pyb110": "OnePlus 16",
       "pyf110": "OnePlus Ace 7",
+      "pyn110": "OnePlus Turbo 7",
       "pyp110": "OnePlus Turbo 7 Pro",
       "pyr110": "\u4e00\u52a0 Turbo 6X Pro",
       "pys110": "PYS110",
@@ -16332,6 +16333,7 @@
       "v2622": "X500 Pro",
       "v2624": "V80 FE",
       "v2626": "V80 Lite 5G",
+      "v2626a": "S70 \u65d7\u8230\u7248",
       "v2627": "Y500",
       "v2628": "T5e",
       "v2633": "X300 FE",
@@ -18395,6 +18397,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-13T17:19:12.563637+00:00",
+  "generated_at": "2026-12-15T22:54:07.388421+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
