@@ -16341,6 +16341,7 @@
       "v2635": "Y500",
       "v2636": "Y31d",
       "v2637": "V70 Lite 5G",
+      "v2637a": "S70",
       "v2638": "Y32",
       "v2639": "Y32 5G",
       "v2640": "S2 FE",
@@ -18397,6 +18398,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-15T22:54:07.388421+00:00",
+  "generated_at": "2026-12-17T09:32:08.376589+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
