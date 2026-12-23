@@ -9088,8 +9088,10 @@
       "cph2913": "Find X10 Pro Max",
       "cph2931": "F35 5G",
       "cph2967": "Reno16 F 5G",
+      "cph2975": "Reno17 5G",
       "cph3007": "K14 Lite",
       "cph3009": "K14 Plus 5G",
+      "cph3013": "Reno17c 5G",
       "cph3669": "A60",
       "f1f": "F1w",
       "f1fw": "F1fw",
@@ -10326,7 +10328,7 @@
       "rmx5378": "realme P4 Lite",
       "rmx5388": "realme Note 80",
       "rmx5398": "realme P4s Lite",
-      "rmx5399": "realme C100i",
+      "rmx5399": "RMX5399",
       "rmx5555": "RMX5555",
       "rmx5566": "realme C85",
       "rmx6688": "\u771f\u6211GT7",
@@ -18398,6 +18400,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-21T10:20:40.320977+00:00",
+  "generated_at": "2026-12-23T09:47:14.414644+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
