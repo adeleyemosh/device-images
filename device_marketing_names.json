@@ -9132,6 +9132,7 @@
       "opd2515": "Pad Mini",
       "opd2516": "Pad Mini",
       "opd2601": "OPPO Pad 6",
+      "opd2603": "OPD2603",
       "opd2604": "Pad 6 F/Pad 6 F Matte Display Edition",
       "opd2605": "Pad 6 F/Pad 6 F Matte Display Edition",
       "opd2613": "Pad Air6",
@@ -9964,6 +9965,7 @@
       "sa3cnt": "",
       "swtv": "Smart TV",
       "t7250": "T7250",
+      "t7280": "T7280",
       "t7305": "T7305_US",
       "t7305l": "T7305L_US",
       "t7310": "T7310_TU",
@@ -15481,6 +15483,7 @@
       "armor x17": "Armor X17",
       "armor x17 pro": "Armor X17 Ultra",
       "armor x17 ultra": "Armor X17 Pro",
+      "armor x18": "Armor X18",
       "armor x31": "Armor X31",
       "armor x31 pro": "Armor X31 Pro",
       "armor x32": "Armor X32",
@@ -16518,7 +16521,8 @@
       "vivo y937": "Y937",
       "vivo z1": "Z1",
       "vivo z1i": "vivo Z1i",
-      "vivo z3x": "vivo Z3x"
+      "vivo z3x": "vivo Z3x",
+      "vp2601": "Pad FE"
     },
     "xiaomi": {
       "2013022": "Hong Mi",
@@ -18400,6 +18404,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-23T09:47:14.414644+00:00",
+  "generated_at": "2026-12-25T10:06:42.887627+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
