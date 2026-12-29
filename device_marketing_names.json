@@ -1806,6 +1806,7 @@
       "wave 10c": "WAVE 10C",
       "wave 2c": "WAVE 2C",
       "wave 3": "WAVE 3",
+      "wave 5c": "WAVE 5C",
       "wave 6c": "WAVE 6C",
       "wave 7c": "WAVE 7C",
       "wave 8": "WAVE 8",
@@ -9138,6 +9139,7 @@
       "opd2613": "Pad Air6",
       "opd2614": "Pad Air6",
       "opd2615": "Pad 6 F Lite Edition",
+      "opd2620": "Pad 6",
       "opg01": "Find X2 Pro",
       "opg02": "OPG02_jp_kdi",
       "opg03": "Find X3 Pro",
@@ -18404,6 +18406,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-27T10:01:48.429868+00:00",
+  "generated_at": "2026-12-29T10:44:11.608653+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
