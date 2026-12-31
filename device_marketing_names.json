@@ -8545,6 +8545,7 @@
       "a001t": "Phone (3a) Lite",
       "a009p": "Nothing Phone (4b)",
       "a024": "Nothing Phone (3)",
+      "a036": "Nothing Phone (4c)",
       "a059": "Nothing Phone (3a)",
       "a059p": "Nothing Phone (3a) Pro",
       "a063": "Nothing Phone (1)",
@@ -9093,6 +9094,7 @@
       "cph3007": "K14 Lite",
       "cph3009": "K14 Plus 5G",
       "cph3013": "Reno17c 5G",
+      "cph3037": "OPPO A7c",
       "cph3669": "A60",
       "f1f": "F1w",
       "f1fw": "F1fw",
@@ -16643,6 +16645,9 @@
       "2602eptc0r": "Xiaomi 17T Pro",
       "2605epn8ec": "Xiaomi 17 Max",
       "2608bpx34c": "Xiaomi 18 Fold",
+      "2609bpn61g": "Xiaomi 18 Pro",
+      "2611fpnfag": "Xiaomi 18 Pro Max",
+      "2611fpnfar": "Xiaomi 18 Pro Max",
       "2612crpffc": "Xiaomi Pad 9 Pro",
       "a201xm": "Xiaomi 12T Pro",
       "a301xm": "Xiaomi 13T Pro",
@@ -18406,6 +18411,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-29T10:44:11.608653+00:00",
+  "generated_at": "2026-12-31T10:30:59.205326+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
