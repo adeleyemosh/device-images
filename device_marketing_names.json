@@ -9094,7 +9094,7 @@
       "cph3007": "K14 Lite",
       "cph3009": "K14 Plus 5G",
       "cph3013": "Reno17c 5G",
-      "cph3037": "OPPO A7c",
+      "cph3037": "A7c",
       "cph3669": "A60",
       "f1f": "F1w",
       "f1fw": "F1fw",
@@ -9138,6 +9138,7 @@
       "opd2603": "OPD2603",
       "opd2604": "Pad 6 F/Pad 6 F Matte Display Edition",
       "opd2605": "Pad 6 F/Pad 6 F Matte Display Edition",
+      "opd2611": "OPPO Pad Air6c 4G SIM\u5361\u7248",
       "opd2613": "Pad Air6",
       "opd2614": "Pad Air6",
       "opd2615": "Pad 6 F Lite Edition",
@@ -18411,6 +18412,6 @@
       "zxy-zte_v6700": "ZXY-ZTE_V6700"
     }
   },
-  "generated_at": "2026-12-31T10:30:59.205326+00:00",
+  "generated_at": "2027-01-01T10:54:24.064260+00:00",
   "source": "https://storage.googleapis.com/play_public/supported_devices.html"
 }
